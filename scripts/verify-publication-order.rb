@@ -36,10 +36,14 @@ fixtures = [
 context = Liquid::Context.new('site' => { 'publications' => fixtures })
 template.render!(context)
 assert(context['featured_publication']['id'] == 'valid', 'Non-main, non-A, or non-corresponding work was featured')
+ties = %w[a b c].map { |id| { 'id' => id, 'path' => id, 'publication_sort_date' => '2026-09' } }
+context = Liquid::Context.new('site' => { 'publications' => ties })
+template.render!(context)
+assert(context['publications_by_date'].map { |paper| paper['id'] } == %w[c b a], 'Same-date order is not deterministic')
 context = Liquid::Context.new('site' => { 'publications' => fixtures.reject { |paper| paper['id'] == 'valid' } })
 template.render!(context)
 assert(context['featured_publication'].nil?, 'Missing eligible work should not produce a featured item')
-puts 'PASS eligibility: Findings, journal, B venue and non-corresponding fixtures excluded'
+puts 'PASS eligibility and ties: non-qualifying fixtures excluded; same-date order deterministic'
 
 by_title = papers.to_h { |paper| [paper.fetch('title').strip, paper] }
 featured = papers.select { |paper| eligible?(paper) }.max_by { |paper| [paper['publication_sort_date'], paper['path']] }

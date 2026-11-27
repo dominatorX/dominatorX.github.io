@@ -1,4 +1,9 @@
-{% assign publications_by_date = site.publications | sort: "path" | sort: "publication_sort_date" | reverse %}
+{% assign publication_dates = site.publications | map: "publication_sort_date" | uniq | sort | reverse %}
+{% assign publications_by_date = "" | split: "," %}
+{% for publication_date in publication_dates %}
+  {% assign publications_on_date = site.publications | where: "publication_sort_date", publication_date | sort: "path" | reverse %}
+  {% assign publications_by_date = publications_by_date | concat: publications_on_date %}
+{% endfor %}
 {% assign featured_publication = nil %}
 {% for publication in publications_by_date %}
   {% if publication.corresponding_author == true and publication.ccf_rank == "A" and publication.publication_track == "main" %}
