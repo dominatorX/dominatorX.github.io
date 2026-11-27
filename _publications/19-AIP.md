@@ -1,6 +1,8 @@
 ---
 title: "Modeling phonon thermal conductivity in spatially confined GaN nanofilms under stress fields and phonon surface scattering"
 collection: publications
+publication_sort_date: '2019-01-24'
+publication_date_source: 'https://api.crossref.org/works/10.1063/1.5079275'
 category: manuscripts
 doi: 'https://doi.org/10.1063/1.5079275'
 excerpt: 'This paper was published while the author was an undergraduate student at Zhejiang University.'

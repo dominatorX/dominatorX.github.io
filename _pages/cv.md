@@ -18,7 +18,13 @@ Education
 
 Publications
 ======
-  <ul>{% for post in site.publications reversed %}
+{% include publication-order.html %}
+  <ul>{% if featured_publication %}
+    {% assign post = featured_publication %}
+    {% include archive-single-cv.html %}
+  {% endif %}
+  {% for post in publications_by_date %}
+    {% if post.id == featured_publication.id %}{% continue %}{% endif %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
   

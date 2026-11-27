@@ -1,0 +1,8 @@
+{% assign publications_by_date = site.publications | sort: "path" | sort: "publication_sort_date" | reverse %}
+{% assign featured_publication = nil %}
+{% for publication in publications_by_date %}
+  {% if publication.corresponding_author == true and publication.ccf_rank == "A" and publication.publication_track == "main" %}
+    {% assign featured_publication = publication %}
+    {% break %}
+  {% endif %}
+{% endfor %}

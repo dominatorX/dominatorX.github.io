@@ -1,6 +1,8 @@
 ---
 title: "Context-Driven Incremental Compression for Multi-Turn Dialogue Generation."
 collection: publications
+publication_sort_date: '2026-09-29'
+publication_date_source: 'https://proceedings.mlr.press/v306/'
 category: conferences
 doi: 'https://icml.cc/virtual/2026/poster/63188'
 excerpt: # 'This paper is about the number 1. The number 2 is left for future work.'

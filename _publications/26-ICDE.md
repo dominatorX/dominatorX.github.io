@@ -1,6 +1,8 @@
 ---
 title: "Efficient Zero-shot and Label-free Log Anomaly Detection for Resource-constrained Systems."
 collection: publications
+publication_sort_date: '2026-05'
+publication_date_source: 'https://api.crossref.org/works/10.1109/ICDE65706.2026.00056'
 category: conferences
 doi: 'https://doi.org/10.1109/ICDE65706.2026.00056'
 excerpt: # 'This paper is about the number 1. The number 2 is left for future work.'
