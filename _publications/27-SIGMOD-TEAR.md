@@ -8,8 +8,8 @@ ccf_rank: A
 publication_track: main
 category: conferences
 doi: 'https://doi.org/10.1145/3856374'
-date: 2026-12-10
-venue: 'ACM SIGMOD 2027 (PACMMOD 4, No. 6)'
+date: 2027-06-13
+venue: 'SIGMOD'
 paperurl: 'https://arxiv.org/pdf/2609.15205'
 citation: Tong Li; Shuye Ding; <b>Jiachuan Wang*</b>; Yongqi Zhang; Shuangyin Li; Lei Chen; Bo Li.
 ---
